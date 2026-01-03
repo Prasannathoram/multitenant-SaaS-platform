@@ -1,10 +1,8 @@
 # 🚀 Multi-Tenant SaaS Platform
 
-> 
-**A production-ready, containerized Project & Task Management System built with a strict Multi-Tenant Architecture.**
+> **A production-ready, containerized Project & Task Management System built with a strict Multi-Tenant Architecture.**
 
 This application is a full-stack SaaS platform designed for organizations to manage teams, projects, and tasks in a completely isolated environment. It demonstrates advanced architectural patterns including **Data Isolation**, **Role-Based Access Control (RBAC)**, and **Subscription Management**.
-
 
 
 ## 🌟 Key Features
@@ -42,7 +40,6 @@ This application is a full-stack SaaS platform designed for organizations to man
     * Real-time dashboard statistics.
 
 ---
-
 
 ## 🛠️ Technology Stack
 
@@ -191,7 +188,7 @@ The system automatically seeds these accounts on startup. You can use them to te
 ## 📂 Project Structure
 
 ```bash
-saas-platform/
+multi-tenant-saas-platform/
 ├── backend/                # Express.js Backend
 │   ├── src/
 │   │   ├── config/         # DB Connection
