@@ -1,6 +1,5 @@
 # Technical Specification
 
-
 ## Project Structure
 
 
