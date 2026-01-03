@@ -1,6 +1,8 @@
 # Technical Specification
 
+
 ## Project Structure
+
 
 ### Backend (`/backend`)
 * **src/config/**: Database configuration and environment setup.
@@ -18,6 +20,7 @@
 * **Dockerfile**: Docker configuration for the React/Vite application.
 
 ---
+
 
 ## Development Setup Guide
 
@@ -39,6 +42,7 @@ The entire application is containerized for a one-command startup.
 
 *Note: The `backend` container automatically runs database migrations and seeds initial data upon startup.*
 
+
 ### Environment Variables
 Managed via `docker-compose.yml`:
 * `POSTGRES_USER` / `POSTGRES_PASSWORD` / `POSTGRES_DB`
@@ -47,6 +51,7 @@ Managed via `docker-compose.yml`:
 
 
 ---
+
 
 ### 4. Update `docs/architecture.md`
 
