@@ -1,8 +1,10 @@
 # 🚀 Multi-Tenant SaaS Platform
 
-> **A production-ready, containerized Project & Task Management System built with a strict Multi-Tenant Architecture.**
+> 
+**A production-ready, containerized Project & Task Management System built with a strict Multi-Tenant Architecture.**
 
 This application is a full-stack SaaS platform designed for organizations to manage teams, projects, and tasks in a completely isolated environment. It demonstrates advanced architectural patterns including **Data Isolation**, **Role-Based Access Control (RBAC)**, and **Subscription Management**.
+
 
 
 ## 🌟 Key Features
@@ -41,6 +43,7 @@ This application is a full-stack SaaS platform designed for organizations to man
 
 ---
 
+
 ## 🛠️ Technology Stack
 
 ### **Frontend**
@@ -64,6 +67,7 @@ This application is a full-stack SaaS platform designed for organizations to man
 
 ---
 
+
 ## 🏗️ Architecture Overview
 
 The system follows a **Three-Tier Architecture**:
@@ -76,11 +80,13 @@ The system follows a **Three-Tier Architecture**:
 
 ---
 
+
 ## 🚀 Installation & Setup
 
 ### **Prerequisites**
 * Docker Desktop(Running)
 * Git
+
 
 ### **Step-by-Step Guide**
 
@@ -116,6 +122,7 @@ docker-compose down
 
 ---
 
+
 ## ⚙️ Environment Variables
 
 The application is pre-configured for the evaluation environment. The `.env` variables are handled via `docker-compose.yml`.
@@ -133,6 +140,7 @@ The application is pre-configured for the evaluation environment. The `.env` var
 
 ---
 
+
 ## 📚 API Documentation
 
 The backend exposes a comprehensive REST API. Full documentation is available in `docs/API.md`.
@@ -148,6 +156,7 @@ The backend exposes a comprehensive REST API. Full documentation is available in
 | `GET` | `/api/tenants` | List all tenants | Super Admin |
 
 ---
+
 
 ## 🧪 Test Credentials (Pre-Seeded)
 
@@ -178,6 +187,7 @@ The system automatically seeds these accounts on startup. You can use them to te
 
 ---
 
+
 ## 📂 Project Structure
 
 ```bash
@@ -202,6 +212,7 @@ saas-platform/
 └── submission.json         # Automated Test Credentials
 
 ```
+
 ## ✅ Conclusion
 
 This project demonstrates the design and implementation of a **production-ready multi-tenant SaaS platform** with a strong focus on **scalability, security, and maintainability**. By applying real-world architectural patterns such as **strict tenant isolation**, **role-based access control**, and **containerized deployment**, the system reflects how modern SaaS applications are built and operated.
