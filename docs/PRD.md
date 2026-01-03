@@ -1,6 +1,5 @@
 # Product Requirements Document (PRD)
 
-
 ## 👤 User Personas
 1.  **Super Admin:** System-level administrator with access to all tenants. Responsible for platform maintenance and plan management.
 2.  **Tenant Admin:** Organization-level administrator. Responsible for managing their team (users), projects, and billing.
